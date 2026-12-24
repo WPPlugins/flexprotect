@@ -1,0 +1,40 @@
+.flexprotect-offer {
+	margin: 1em 0 1.25em;
+	padding: 0.9em 1em;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 8px;
+}
+
+.flexprotect-offer legend {
+	font-weight: 600;
+	padding: 0 0.35em;
+	font-size: 0.95em;
+}
+
+.flexprotect-offer .flexprotect-option {
+	display: block;
+	margin: 0.35em 0;
+	cursor: pointer;
+	line-height: 1.4;
+}
+
+.flexprotect-offer .flexprotect-option input {
+	margin-right: 0.5em;
+}
+
+.flexprotect-offer .fp-label {
+	font-size: 0.95em;
+}
+
+.flexprotect-offer .fp-sub {
+	display: block;
+	margin-left: 1.7em;
+	font-size: 0.8em;
+	opacity: 0.7;
+}
+
+.flexprotect-offer .fp-fineprint {
+	margin: 0.6em 0 0;
+	font-size: 0.75em;
+	opacity: 0.6;
+}
